@@ -1,1 +1,1 @@
-# odin-recipes
+There are some recipes.
